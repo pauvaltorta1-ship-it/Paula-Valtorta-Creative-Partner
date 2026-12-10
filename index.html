@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paula Valtorta — Senior Art Director & Creative Partner. Strategy, art direction, branding and content.">
+  <title>Paula Valtorta — Creative Partner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #FFF5E8;
+      --ink: #230558;
+      --acid: #FF5C00;
+      --purple: #D2B9FF;
+      --orange: #FF5C00;
+      --line: rgba(35,5,88,.22);
+      --mono: "DM Mono", monospace;
+      --display: "Space Grotesk", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--display);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button { font: inherit; }
+
+    .wrap {
+      width: min(1320px, 90%);
+      margin: auto;
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+
+    .section {
+      padding: 110px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+      margin-bottom: 65px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(42px, 7vw, 92px);
+      line-height: .92;
+      letter-spacing: -.075em;
+      max-width: 850px;
+    }
+
+    .section-heading p {
+      max-width: 250px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* NAVIGATION */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 5%;
+      width: 100%;
+      background: rgba(255, 245, 232, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -.06em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .nav a:hover { opacity: .55; }
+
+    .nav-top {
+      padding: 6px 10px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 28px 0 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-kicker { margin-bottom: 24px; }
+
+    .hero h1 {
+      font-size: clamp(58px, 10.5vw, 148px);
+      line-height: .82;
+      letter-spacing: -.095em;
+      max-width: 1100px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 span {
+      color: var(--orange);
+      font-style: italic;
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 25px;
+      margin-top: 44px;
+    }
+
+    .hero-description {
+      font-size: 18px;
+      line-height: 1.4;
+      max-width: 420px;
+    }
+
+    .hero-description strong {
+      display: block;
+      font-size: 12px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .round-sticker {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      background: var(--acid);
+      color: var(--paper);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 11px;
+      line-height: 1.3;
+      transform: rotate(10deg);
+      animation: float 4s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes float {
+      50% { transform: rotate(-5deg) translateY(-10px); }
+    }
+
+    .hero-decoration {
+      position: absolute;
+      right: 7%;
+      top: 10%;
+      width: 220px;
+      height: 220px;
+      border: 2px solid var(--purple);
+      border-radius: 50%;
+      opacity: .85;
+      pointer-events: none;
+    }
+
+    .hero-decoration::before,
+    .hero-decoration::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+
+    .hero-decoration::before {
+      top: 20px;
+      left: -20px;
+      background: var(--orange);
+    }
+
+    .hero-decoration::after {
+      bottom: 10px;
+      right: -15px;
+      background: var(--purple);
+    }
+
+    /* SWIPEABLE SECTION BAR INSIDE HERO */
+
+    .hero-swipe {
+      margin-top: 42px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .hero-swipe-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .hero-swipe-controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .swipe-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-family: var(--mono);
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .swipe-btn:hover {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .swipe-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 6px;
+      cursor: grab;
+      user-select: none;
+    }
+
+    .swipe-track::-webkit-scrollbar { display: none; }
+    .swipe-track.dragging { cursor: grabbing; }
+
+    .swipe-card {
+      flex: 0 0 245px;
+      scroll-snap-align: start;
+      border: 1px solid var(--ink);
+      background: var(--purple);
+      color: var(--ink);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 124px;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
+    }
+
+    .swipe-card:hover {
+      transform: translateY(-4px);
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .swipe-card--accent {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .swipe-card--accent:hover {
+      background: var(--acid);
+      color: var(--paper);
+    }
+
+    .swipe-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    .swipe-card-title {
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: -.04em;
+      margin-top: 12px;
+    }
+
+    .swipe-card-sub {
+      font-size: 12px;
+      opacity: .8;
+      margin-top: 4px;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 15px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid currentColor;
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+    }
+
+    .text-link span {
+      font-size: 18px;
+      transition: transform .2s;
+    }
+
+    .text-link:hover span { transform: translateX(6px); }
+
+    /* SERVICES */
+
+    .services-intro {
+      max-width: 600px;
+      font-size: 19px;
+      line-height: 1.5;
+    }
+
+    .service-item { border-top: 1px solid var(--line); }
+    .service-item:last-child { border-bottom: 1px solid var(--line); }
+
+    .service-trigger {
+      width: 100%;
+      background: transparent;
+      color: var(--ink);
+      border: 0;
+      padding: 30px 0;
+      display: grid;
+      grid-template-columns: 60px 1fr 50px;
+      align-items: center;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .service-number {
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    .service-title {
+      font-size: clamp(27px, 4vw, 53px);
+      letter-spacing: -.06em;
+      font-weight: 600;
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      transition: .3s;
+    }
+
+    .service-item.active .service-icon {
+      background: var(--acid);
+      color: var(--paper);
+      border-color: var(--acid);
+      transform: rotate(45deg);
+    }
+
+    .service-content {
+      display: none;
+      padding: 0 8% 45px 60px;
+      max-width: 1050px;
+    }
+
+    .service-item.active .service-content {
+      display: block;
+      animation: reveal .35s ease;
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .service-lead {
+      font-size: clamp(20px, 2.5vw, 30px);
+      line-height: 1.3;
+      max-width: 760px;
+      margin-bottom: 22px;
+    }
+
+    .service-copy {
+      max-width: 700px;
+      font-size: 15px;
+      line-height: 1.7;
+      opacity: .85;
+      margin-bottom: 30px;
+    }
+
+    .service-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+    }
+
+    .service-details h4 {
+      font-family: var(--mono);
+      text-transform: uppercase;
+      font-size: 10px;
+      margin-bottom: 15px;
+      letter-spacing: .1em;
+    }
+
+    .service-details ul { list-style: none; }
+
+    .service-details li {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .service-note {
+      margin-top: 30px;
+      background: var(--purple);
+      color: var(--ink);
+      border-left: 4px solid var(--acid);
+      padding: 20px;
+      font-size: 14px;
+      line-height: 1.5;
+      max-width: 700px;
+    }
+
+    /* AGENCY PARTNER */
+
+    .partner {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 110px 0;
+    }
+
+    .partner .eyebrow { color: var(--purple); }
+
+    .partner h2 {
+      font-size: clamp(55px, 10vw, 130px);
+      line-height: .85;
+      letter-spacing: -.09em;
+      max-width: 1000px;
+      margin: 40px 0;
+    }
+
+    .partner h2 span {
+      color: var(--acid);
+      font-style: italic;
+    }
+
+    .partner-intro {
+      max-width: 650px;
+      font-size: 19px;
+      line-height: 1.5;
+      margin-bottom: 60px;
+    }
+
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(255,245,232,.22);
+      border: 1px solid rgba(255,245,232,.22);
+      margin-bottom: 55px;
+    }
+
+    .partner-card {
+      background: var(--ink);
+      padding: 30px;
+      min-height: 220px;
+    }
+
+    .partner-card .eyebrow { color: var(--purple); }
+
+    .partner-card h3 {
+      font-size: 25px;
+      margin: 35px 0 15px;
+      letter-spacing: -.04em;
+    }
+
+    .partner-card p {
+      font-size: 14px;
+      line-height: 1.6;
+      opacity: .78;
+    }
+
+    .partner .text-link { color: var(--acid); }
+
+    /* PORTFOLIO */
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px 25px;
+    }
+
+    .project { display: block; }
+
+    .project-image {
+      aspect-ratio: 4 / 3;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+      transition: transform .35s;
+    }
+
+    .project:hover .project-image { transform: translateY(-6px); }
+
+    .project-image span {
+      font-size: clamp(32px, 5vw, 70px);
+      font-weight: 700;
+      letter-spacing: -.08em;
+      text-align: center;
+      line-height: .9;
+      padding: 20px;
+    }
+
+    .project:nth-child(1) .project-image { background: var(--purple); color: var(--ink); }
+    .project:nth-child(2) .project-image { background: var(--acid); color: var(--paper); }
+    .project:nth-child(3) .project-image { background: var(--ink); color: var(--paper); }
+    .project:nth-child(4) .project-image { background: #E4D5FF; color: var(--ink); }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 15px;
+    }
+
+    .project-meta h3 {
+      font-size: 19px;
+      letter-spacing: -.04em;
+    }
+
+    .project-meta p {
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      text-align: right;
+    }
+
+    .portfolio-footer { margin-top: 55px; }
+
+    /* ABOUT */
+
+    .about {
+      background: var(--purple);
+      color: var(--ink);
+    }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .about h2 {
+      font-size: clamp(55px, 9vw, 110px);
+      line-height: .85;
+      letter-spacing: -.09em;
+    }
+
+    .about-collage {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .about-collage-item {
+      width: 155px;
+      aspect-ratio: 1 / 1;
+      border: 2px solid var(--ink);
+      background: var(--paper);
+      overflow: hidden;
+      box-shadow: 6px 6px 0 var(--ink);
+      transition: transform .25s ease;
+    }
+
+    .about-collage-item + .about-collage-item {
+      margin-top: -26px;
+      margin-left: 34px;
+    }
+
+    .about-collage-item:nth-child(1) { transform: rotate(-3deg); z-index: 1; }
+    .about-collage-item:nth-child(2) { transform: rotate(2.5deg); z-index: 2; }
+    .about-collage-item:nth-child(3) { transform: rotate(-2deg); z-index: 3; }
+
+    .about-collage-item:hover {
+      transform: rotate(0deg) scale(1.04);
+      z-index: 10;
+    }
+
+    .about-collage-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-photo-1 { object-position: 50% 18%; }
+    .about-photo-2 { object-position: 58% 45%; }
+    .about-photo-3 { object-position: 50% 38%; }
+
+    .about-right {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .about-copy {
+      font-size: 18px;
+      line-height: 1.65;
+      max-width: 570px;
+    }
+
+    .about-copy p + p { margin-top: 20px; }
+
+    .about-stamp {
+      margin-top: 40px;
+      margin-left: auto;
+      width: 150px;
+      height: 150px;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 11px;
+      line-height: 1.4;
+      transform: rotate(-12deg);
+    }
+
+    /* CONTACT */
+
+    .contact {
+      padding: 130px 0;
+      background: var(--acid);
+      color: var(--paper);
+    }
+
+    .contact h2 {
+      font-size: clamp(60px, 11vw, 145px);
+      line-height: .82;
+      letter-spacing: -.095em;
+      max-width: 1050px;
+      margin: 35px 0 55px;
+    }
+
+    .contact-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 30px;
+    }
+
+    .contact-bottom p {
+      font-size: 17px;
+      max-width: 350px;
+      line-height: 1.5;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-button {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 18px 25px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      font-size: 11px;
+      transition: .2s;
+    }
+
+    .contact-button:hover {
+      background: var(--purple);
+      color: var(--ink);
+      transform: translateY(-4px);
+    }
+
+    /* FLOATING BACK TO TOP */
+
+    .floating-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 35;
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--paper);
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity .25s ease, transform .25s ease, background .2s ease;
+    }
+
+    .floating-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .floating-top:hover {
+      background: var(--acid);
+      color: var(--paper);
+    }
+
+    footer {
+      padding: 25px 0;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .topbar { padding: 16px 5%; }
+
+      .nav {
+        display: none;
+        position: absolute;
+        z-index: 45;
+        top: 62px;
+        left: 5%;
+        right: 5%;
+        background: var(--purple);
+        color: var(--ink);
+        border: 1px solid var(--ink);
+        padding: 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .nav.open { display: flex; }
+
+      .menu-toggle { display: block; }
+
+      .hero { padding: 20px 0 45px; }
+
+      .hero-decoration {
+        width: 120px;
+        height: 120px;
+        right: 0;
+        top: 8%;
+      }
+
+      .hero-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-top: 32px;
+      }
+
+      .round-sticker {
+        width: 110px;
+        height: 110px;
+        font-size: 10px;
+        align-self: flex-end;
+      }
+
+      .swipe-card { flex: 0 0 210px; }
+
+      .section { padding: 75px 0; }
+
+      .section-heading {
+        flex-direction: column;
+        margin-bottom: 45px;
+      }
+
+      .service-trigger {
+        grid-template-columns: 35px 1fr 40px;
+      }
+
+      .service-content { padding: 0 0 35px 35px; }
+
+      .service-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .partner-grid,
+      .portfolio-grid,
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .partner-card { min-height: 180px; }
+
+      .project-meta { flex-direction: column; }
+
+      .project-meta p { text-align: left; }
+
+      .about-collage-item {
+        width: 130px;
+      }
+
+      .about-layout { gap: 40px; }
+
+      .about-stamp {
+        margin-left: 0;
+        align-self: flex-end;
+      }
+
+      .contact-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .contact-links {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .contact-button { text-align: center; }
+
+      .floating-top {
+        right: 16px;
+        bottom: 16px;
+      }
+
+      .footer-inner { flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="topbar">
+    <a class="logo" href="#home">PAULA VALTORTA®</a>
+
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a>
+      <a href="#partner">For agencies</a>
+      <a href="#work">Selected work</a>
+      <a href="#about">About me</a>
+      <a href="#contact">Contact ↗</a>
+      <a class="nav-top" href="#home">↑ Top</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="wrap hero" id="home">
+      <div class="hero-decoration"></div>
+
+      <div>
+        <p class="eyebrow hero-kicker">Independent creative · Malta / Worldwide</p>
+        <h1>
+          Your next<br>
+          big idea is<br>
+          one click <span>away.</span>
+        </h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-description">
+          <strong>Paula Valtorta — Senior Art Director & Creative Partner</strong>
+          Strategic thinking, creative ideas and visual communication for brands, businesses and creative teams.
+        </div>
+
+        <div class="round-sticker">
+          GOOD IDEAS<br>
+          DON'T HAVE<br>
+          BORDERS ✳
+        </div>
+      </div>
+
+      <div class="hero-swipe" aria-label="Quick section navigation">
+        <div class="hero-swipe-bar">
+          <span class="eyebrow">Swipe or tap to jump to a section →</span>
+          <div class="hero-swipe-controls">
+            <button class="swipe-btn" id="swipePrev" type="button" aria-label="Scroll sections left">←</button>
+            <button class="swipe-btn" id="swipeNext" type="button" aria-label="Scroll sections right">→</button>
+          </div>
+        </div>
+
+        <div class="swipe-track" id="swipeTrack">
+          <a class="swipe-card swipe-card--accent" href="#partner">
+            <div class="swipe-card-top">
+              <span>02 / Agencies</span>
+              <span>↗</span>
+            </div>
+            <div>
+              <div class="swipe-card-title">For agencies</div>
+              <div class="swipe-card-sub">Freelance art direction & creative partner</div>
+            </div>
+          </a>
+
+          <a class="swipe-card" href="#services">
+            <div class="swipe-card-top">
+              <span>01 / Services</span>
+              <span>↗</span>
+            </div>
+            <div>
+              <div class="swipe-card-title">Services</div>
+              <div class="swipe-card-sub">Strategy, campaigns, social & design</div>
+            </div>
+          </a>
+
+          <a class="swipe-card" href="#work">
+            <div class="swipe-card-top">
+              <span>03 / Portfolio</span>
+              <span>↗</span>
+            </div>
+            <div>
+              <div class="swipe-card-title">Selected work</div>
+              <div class="swipe-card-sub">4 featured case studies on Behance</div>
+            </div>
+          </a>
+
+          <a class="swipe-card" href="#about">
+            <div class="swipe-card-top">
+              <span>04 / Profile</span>
+              <span>↗</span>
+            </div>
+            <div>
+              <div class="swipe-card-title">About me</div>
+              <div class="swipe-card-sub">Background, mindset & how I work</div>
+            </div>
+          </a>
+
+          <a class="swipe-card" href="#contact">
+            <div class="swipe-card-top">
+              <span>05 / Connect</span>
+              <span>↗</span>
+            </div>
+            <div>
+              <div class="swipe-card-title">Contact</div>
+              <div class="swipe-card-sub">Start a project or collaboration</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / What I do</p>
+            <h2>Creative solutions,<br>made for your next move.</h2>
+          </div>
+          <p class="services-intro">
+            No copy-paste formulas. Every brand, business and audience is different.
+            I combine strategy and creativity to find the right way forward.
+          </p>
+        </div>
+
+        <div class="service-list">
+
+          <article class="service-item active">
+            <button class="service-trigger" aria-expanded="true">
+              <span class="service-number">01</span>
+              <span class="service-title">Strategy & Brand</span>
+              <span class="service-icon">+</span>
+            </button>
+            <div class="service-content">
+              <p class="service-lead">
+                Before making noise, let's make sure we have something worth saying.
+              </p>
+              <p class="service-copy">
+                Good communication starts with understanding. Your business, your goals,
+                your audience and the market you operate in. I help you connect those dots
+                and build a clear direction for your brand.
+                <br><br>
+                Whether you're launching something new, preparing for a new season or
+                looking to take your business further, we'll work on a strategy that
+                gives your ideas purpose and your communication direction.
+              </p>
+              <div class="service-details">
+                <div>
+                  <h4>What we can work on</h4>
+                  <ul>
+                    <li>Brand positioning & differentiation</li>
+                    <li>Business and brand communication audit</li>
+                    <li>Audience and customer understanding</li>
+                    <li>Communication strategy</li>
+                    <li>Brand identity and refresh</li>
+                    <li>Tone of voice and key messaging</li>
+                    <li>Seasonal and marketing planning</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What this helps you achieve</h4>
+                  <ul>
+                    <li>Understand what makes your business different</li>
+                    <li>Connect with the right audience</li>
+                    <li>Communicate with more clarity and consistency</li>
+                    <li>Anticipate upcoming seasons and opportunities</li>
+                    <li>Make more purposeful creative decisions</li>
+                    <li>Build a stronger brand over time</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="service-note">
+                <strong>Think ahead, not just post ahead.</strong>
+                A good strategy helps you prepare for what's coming next,
+                instead of constantly reacting to what's happening now.
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button class="service-trigger" aria-expanded="false">
+              <span class="service-number">02</span>
+              <span class="service-title">Creative & Campaigns</span>
+              <span class="service-icon">+</span>
+            </button>
+            <div class="service-content">
+              <p class="service-lead">
+                Big ideas deserve more than a pretty picture. They need a point of view.
+              </p>
+              <p class="service-copy">
+                I develop creative concepts that turn business goals and communication
+                challenges into ideas people can understand, remember and connect with.
+                From a product launch to a seasonal campaign, the goal is to create
+                communication with a clear concept and a strong visual identity.
+                <br><br>
+                I bring together advertising thinking, art direction and design to
+                develop ideas that work across different formats and touchpoints.
+              </p>
+              <div class="service-details">
+                <div>
+                  <h4>What I can create</h4>
+                  <ul>
+                    <li>Creative concept development</li>
+                    <li>Advertising campaigns</li>
+                    <li>Product and business launches</li>
+                    <li>Seasonal and promotional campaigns</li>
+                    <li>Art direction</li>
+                    <li>Campaign visual systems</li>
+                    <li>Creative storytelling</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>From idea to execution</h4>
+                  <ul>
+                    <li>Concept and creative territories</li>
+                    <li>Visual references and moodboards</li>
+                    <li>Key visuals and campaign assets</li>
+                    <li>Adaptations for different platforms</li>
+                    <li>Communication pieces and promotional material</li>
+                    <li>Creative production support</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="service-note">
+                From the first brainstorm to the final visual,
+                let's create something that gives people a reason to look twice.
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button class="service-trigger" aria-expanded="false">
+              <span class="service-number">03</span>
+              <span class="service-title">Social Media & Content</span>
+              <span class="service-icon">+</span>
+            </button>
+            <div class="service-content">
+              <p class="service-lead">
+                Don't just show up on people's feeds. Give them a reason to stop scrolling.
+              </p>
+              <p class="service-copy">
+                Social media is more than keeping an account active.
+                It's an opportunity to build relationships, communicate your value
+                and turn attention into interest.
+                <br><br>
+                I help businesses create a consistent and recognizable content
+                presence, combining strategic planning, creative ideas, design
+                and audiovisual storytelling.
+              </p>
+              <div class="service-details">
+                <div>
+                  <h4>Strategy & planning</h4>
+                  <ul>
+                    <li>Social media strategy</li>
+                    <li>Content pillars and themes</li>
+                    <li>Audience-focused content planning</li>
+                    <li>Monthly content calendars</li>
+                    <li>Campaign and seasonal planning</li>
+                    <li>Platform-specific creative direction</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Creation & production</h4>
+                  <ul>
+                    <li>Creative content concepts</li>
+                    <li>Graphic design and social assets</li>
+                    <li>Reels and short-form video editing</li>
+                    <li>Copywriting and captions</li>
+                    <li>Visual storytelling</li>
+                    <li>Content production and coordination</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="service-note">
+                The goal isn't to post more. It's to communicate better,
+                create a stronger connection and make every piece of content count.
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button class="service-trigger" aria-expanded="false">
+              <span class="service-number">04</span>
+              <span class="service-title">Business Communication</span>
+              <span class="service-icon">+</span>
+            </button>
+            <div class="service-content">
+              <p class="service-lead">
+                Your business has something special. Let's make sure people see it.
+              </p>
+              <p class="service-copy">
+                Especially in hospitality, tourism and local businesses, the right
+                communication can make a real difference. It's about understanding
+                what visitors and customers are looking for, identifying what makes
+                your offer stand out and communicating it at the right moment.
+                <br><br>
+                I help businesses turn their goals into practical communication
+                ideas, from preparing for a new season to promoting an experience,
+                attracting new customers or giving a brand a clearer identity.
+              </p>
+              <div class="service-details">
+                <div>
+                  <h4>Where I can help</h4>
+                  <ul>
+                    <li>Hospitality and tourism communication</li>
+                    <li>Hotels, restaurants and local businesses</li>
+                    <li>Seasonal marketing campaigns</li>
+                    <li>New openings and business launches</li>
+                    <li>Promotional communication</li>
+                    <li>Local audience engagement</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What we can develop</h4>
+                  <ul>
+                    <li>Business communication strategy</li>
+                    <li>Customer-focused campaigns</li>
+                    <li>Social media and content plans</li>
+                    <li>Promotional and visual materials</li>
+                    <li>Brand storytelling</li>
+                    <li>Creative ideas to support business goals</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="service-note">
+                Whether you're getting ready for high season or looking to attract
+                a new audience, let's make your communication work harder for your business.
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button class="service-trigger" aria-expanded="false">
+              <span class="service-number">05</span>
+              <span class="service-title">Graphic Design & Art Direction</span>
+              <span class="service-icon">+</span>
+            </button>
+            <div class="service-content">
+              <p class="service-lead">
+                Make it look good. Make it mean something.
+              </p>
+              <p class="service-copy">
+                Design is not decoration. It's a way of giving ideas a visual
+                language and making communication recognizable.
+                I bring an advertising and art direction perspective to the
+                development of visual identities, campaign assets and digital
+                and printed materials.
+                <br><br>
+                From a single design piece to a complete visual system,
+                every element should feel connected to the idea behind it.
+              </p>
+              <div class="service-details">
+                <div>
+                  <h4>Design services</h4>
+                  <ul>
+                    <li>Brand identity and visual systems</li>
+                    <li>Graphic design</li>
+                    <li>Digital and print materials</li>
+                    <li>Social media design</li>
+                    <li>Presentation and pitch design</li>
+                    <li>Campaign adaptations</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Art direction</h4>
+                  <ul>
+                    <li>Visual concepts and moodboards</li>
+                    <li>Creative direction</li>
+                    <li>Image and visual language development</li>
+                    <li>Campaign visual consistency</li>
+                    <li>Creative supervision</li>
+                    <li>Design systems and guidelines</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="service-note">
+                Thoughtful design helps your brand become more recognizable,
+                more consistent and easier to remember.
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE PARTNER -->
+
+    <section class="partner" id="partner">
+      <div class="wrap">
+        <p class="eyebrow">02 / For agencies & creative teams</p>
+
+        <h2>
+          Need an extra<br>
+          creative <span>mind?</span>
+        </h2>
+
+        <p class="partner-intro">
+          I'm available to collaborate with agencies, studios and creative teams
+          looking for experienced freelance support.
+          Whether you need someone for a specific project, a busy season or
+          ongoing creative assistance, I can jump in and become part of your team.
+          <br><br>
+          Not just an extra pair of hands. An extra creative mind.
+        </p>
+
+        <div class="partner-grid">
+          <div class="partner-card">
+            <p class="eyebrow">01 / Project based</p>
+            <h3>Need help with a project?</h3>
+            <p>
+              From creative concepts and campaign development to art direction,
+              graphic design and video editing.
+            </p>
+          </div>
+          <div class="partner-card">
+            <p class="eyebrow">02 / Seasonal support</p>
+            <h3>Busy season coming up?</h3>
+            <p>
+              Bring in an experienced creative collaborator during peak periods,
+              launches, pitches or demanding production schedules.
+            </p>
+          </div>
+          <div class="partner-card">
+            <p class="eyebrow">03 / Ongoing collaboration</p>
+            <h3>Need a creative partner?</h3>
+            <p>
+              Flexible monthly support for agencies and teams that need
+              consistent creative thinking and hands-on execution.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-grid">
+          <div class="partner-card">
+            <p class="eyebrow">Creative support</p>
+            <h3>Art Direction</h3>
+            <p>Creative concepts, campaign development and visual direction.</p>
+          </div>
+          <div class="partner-card">
+            <p class="eyebrow">Design support</p>
+            <h3>Graphic Design</h3>
+            <p>Campaign assets, presentations, brand materials and digital design.</p>
+          </div>
+          <div class="partner-card">
+            <p class="eyebrow">Content support</p>
+            <h3>Video & Content</h3>
+            <p>Short-form video editing, social media creative and content production.</p>
+          </div>
+        </div>
+
+        <a class="text-link" href="#work">Take a look at my work <span>↘</span></a>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / Selected work</p>
+            <h2>A few things<br>I've been creating.</h2>
+          </div>
+          <p>
+            Selected projects on Behance.
+            Click any case study to view the full work.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+
+          <a class="project" href="https://www.behance.net/gallery/190608383/BZRP-FC-ADIDAS" target="_blank" rel="noopener">
+            <div class="project-image">
+              <span>BZRP<br>FC × ADIDAS</span>
+            </div>
+            <div class="project-meta">
+              <h3>BZRP FC × Adidas</h3>
+              <p>Behance Case Study ↗</p>
+            </div>
+          </a>
+
+          <a class="project" href="https://www.behance.net/gallery/217853145/Concepto-Navideno-Converse-Global" target="_blank" rel="noopener">
+            <div class="project-image">
+              <span>CONVERSE<br>GLOBAL</span>
+            </div>
+            <div class="project-meta">
+              <h3>Concepto Navideño — Converse Global</h3>
+              <p>Behance Case Study ↗</p>
+            </div>
+          </a>
+
+          <a class="project" href="https://www.behance.net/gallery/253968275/Campana-de-Lanzamiento-Prime-Video" target="_blank" rel="noopener">
+            <div class="project-image">
+              <span>PRIME<br>VIDEO I</span>
+            </div>
+            <div class="project-meta">
+              <h3>Campaña de Lanzamiento — Prime Video</h3>
+              <p>Behance Case Study ↗</p>
+            </div>
+          </a>
+
+          <a class="project" href="https://www.behance.net/gallery/259461151/Campana-de-Lanzamiento-Prime-Video" target="_blank" rel="noopener">
+            <div class="project-image">
+              <span>PRIME<br>VIDEO II</span>
+            </div>
+            <div class="project-meta">
+              <h3>Campaña de Lanzamiento — Prime Video</h3>
+              <p>Behance Case Study ↗</p>
+            </div>
+          </a>
+
+        </div>
+
+        <div class="portfolio-footer">
+          <a class="text-link" href="https://www.behance.net/paulavaltorta" target="_blank" rel="noopener">View full profile on Behance <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="section about" id="about">
+      <div class="wrap about-layout">
+        <div>
+          <h2>About<br>me.</h2>
+
+          <div class="about-collage" aria-label="Photos of Paula Valtorta">
+            <div class="about-collage-item">
+              <img class="about-photo-1" src="DSC_8846 (1).jpg" alt="Paula Valtorta portrait">
+            </div>
+            <div class="about-collage-item">
+              <img class="about-photo-2" src="WhatsApp Image 2026-12-08 at 1.47.29 PM.jpeg" alt="Paula Valtorta on set">
+            </div>
+            <div class="about-collage-item">
+              <img class="about-photo-3" src="WhatsApp Image 2026-12-08 at 1.59.42 PM.jpeg" alt="Paula Valtorta working on the go">
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-copy">
+            <p>
+              I'm Paula Valtorta, a Senior Art Director and creative collaborator
+              working across strategy, campaigns, social content and visual identity.
+              I care about ideas that feel sharp, human and built around a real
+              reason to exist.
+            </p>
+            <p>
+              Whether I'm partnering with a brand directly or stepping into an
+              agency team, I bring strategic clarity, visual craft and hands-on
+              execution from early concepts to final deliverables.
+            </p>
+          </div>
+
+          <div class="about-stamp">
+            BASED IN MALTA<br>
+            WORKING<br>
+            WORLDWIDE ✳
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">04 / Let's talk</p>
+
+        <h2>
+          Got a project<br>
+          or an idea<br>
+          <span>in mind?</span>
+        </h2>
+
+        <div class="contact-bottom">
+          <p>
+            Available for freelance projects, agency collaborations, campaigns and
+            creative direction worldwide.
+          </p>
+
+          <div class="contact-links">
+            <a class="contact-button" href="mailto:pauvaltorta1@gmail.com">Email me ↗</a>
+            <a class="contact-button" href="https://www.linkedin.com/in/paula-valtorta-74442918a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="contact-button" href="https://www.behance.net/paulavaltorta" target="_blank" rel="noopener">Behance ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="floating-top" id="floatingTop" href="#home" aria-label="Back to top">↑ TOP</a>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>PAULA VALTORTA® — CREATIVE PARTNER</span>
+      <span>MALTA / WORLDWIDE</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    const floatingTop = document.getElementById('floatingTop');
+
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 360) {
+        floatingTop.classList.add('visible');
+      } else {
+        floatingTop.classList.remove('visible');
+      }
+    }, { passive: true });
+
+    document.querySelectorAll('.service-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.service-item');
+        const isActive = item.classList.contains('active');
+
+        document.querySelectorAll('.service-item').forEach(other => {
+          other.classList.remove('active');
+          other.querySelector('.service-trigger').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isActive) {
+          item.classList.add('active');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    const swipeTrack = document.getElementById('swipeTrack');
+    const swipePrev = document.getElementById('swipePrev');
+    const swipeNext = document.getElementById('swipeNext');
+
+    swipePrev.addEventListener('click', () => {
+      swipeTrack.scrollBy({ left: -260, behavior: 'smooth' });
+    });
+
+    swipeNext.addEventListener('click', () => {
+      swipeTrack.scrollBy({ left: 260, behavior: 'smooth' });
+    });
+
+    let isDown = false;
+    let startX = 0;
+    let scrollStart = 0;
+    let dragged = false;
+
+    swipeTrack.addEventListener('mousedown', (e) => {
+      isDown = true;
+      dragged = false;
+      swipeTrack.classList.add('dragging');
+      startX = e.pageX - swipeTrack.offsetLeft;
+      scrollStart = swipeTrack.scrollLeft;
+    });
+
+    window.addEventListener('mouseup', () => {
+      isDown = false;
+      swipeTrack.classList.remove('dragging');
+      setTimeout(() => { dragged = false; }, 0);
+    });
+
+    swipeTrack.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - swipeTrack.offsetLeft;
+      const walk = (x - startX) * 1.4;
+      if (Math.abs(walk) > 5) dragged = true;
+      swipeTrack.scrollLeft = scrollStart - walk;
+    });
+
+    swipeTrack.querySelectorAll('a').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (dragged) e.preventDefault();
+      });
+    });
+  </script>
+
+</body>
+</html>
